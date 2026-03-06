@@ -1,0 +1,29 @@
+.chat-input-user{
+    display:flex;
+    justify-content:end;
+    align-items:start;
+}
+      
+.chat-input-robot{
+    display:flex;
+    align-items:start;
+}
+
+.chat-message-container{
+    flex-grow:1;
+    margin-top:20px;
+    overflow:scroll;
+    scrollbar-width:none;
+}
+
+.my-image{
+    height:45px;
+    border-radius:50px;
+    object-fit:cover;
+}
+
+.chat-msg-time {
+  font-size: 14px;
+  color: rgb(125, 125, 125);
+  margin-top: 5px;
+}

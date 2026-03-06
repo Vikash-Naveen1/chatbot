@@ -1,0 +1,61 @@
+
+      .send-button{
+        background-color:rgb(70, 200, 128);
+        padding:12px 15px;
+        margin-left:10px;
+        border:none;
+        border-radius:10px;
+        color:white;
+        font-size:15px;
+        margin-bottom:10px;
+      }
+
+      .clear-msg{
+        background-color:rgb(156, 165, 160);
+        padding:12px 15px;
+        margin-left:10px;
+        border:none;
+        border-radius:10px;
+        color:white;
+        font-size:15px;
+        margin-bottom:10px;
+      }
+
+      .send-message{
+        padding:12px 15px;
+        font-size:15px;
+        border-width:1px;
+        border-radius:10px;
+        flex-grow:1;
+        margin-bottom:10px;
+      }
+
+
+
+      .width-setter{
+        max-width:600px;
+        margin-left:auto;
+        margin-right:auto;
+        height:100vh;
+        display:flex;
+        flex-direction:column;
+      }
+
+      
+
+      .text-message{
+        background-color:rgb(155, 194, 194);
+        max-width:300px;
+        padding:12px 15px;
+        border-radius:10px;
+        margin-right:10px;
+        margin-left:10px;
+        margin-top:10px;
+        margin-bottom:10px;
+      }
+
+      
+      .welcome-msg{
+        color:rgb(120,120,120);
+        text-align:center;
+      }
